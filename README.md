@@ -15,11 +15,9 @@ computational methods to real-world engineering problems.
    **Material Formulation** - anisotropic material formulation (MATLAB)
    **Damage** - Isotropic damage analysis for linear and Voce-type damage hardening (MATLAB)
 
-🤖 **Object Detection** — Computer vision for engineering  
-   inspection applications (Python)  
+🤖 **Object Detection** — Computer vision for engineering inspection applications (Python)  
    
-📐 **Computational Mechanics** — FEM  and IGA implementations  
-   and numerical methods (MATLAB)  
+📐 **Computational Mechanics** — FEM  and IGA implementations and numerical methods (MATLAB)  
 
 ## Technical Skills
 `MATLAB` `Python` `FEM`  `SBFEM` `IGA` `Damage Mechanics`  
