@@ -17,6 +17,7 @@ computational methods to real-world engineering problems.
 
 🤖 **Object Detection** — Computer vision for engineering  
    inspection applications (Python)  
+   
 📐 **Computational Mechanics** — FEM  and IGA implementations  
    and numerical methods (MATLAB)  
 
