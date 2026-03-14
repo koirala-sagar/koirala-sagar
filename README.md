@@ -12,7 +12,7 @@ computational methods to real-world engineering problems.
 
 ## Featured Projects
 🔬 **Scaled Boundary FEM** —Displacement-based and mixed displacement-pressure-based polygonal finite element formulation (MATLAB)
-   **Material Formulation** - anisotropic material formulation and damage models (MATLAB)
+   **Material Formulation** - anisotropic material formulation (MATLAB)
    **Damage** - Isotropic damage analysis for linear and Voce-type damage hardening (MATLAB)
 
 🤖 **Object Detection** — Computer vision for engineering  
