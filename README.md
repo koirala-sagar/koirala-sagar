@@ -1,4 +1,4 @@
-# Hi, I'm [sagar] 👋
+# Hi, I'm Sagar 👋
 
 🎓 MSc Civil Engineering — Advanced Computational Methods  
 🏛️ RWTH Aachen University, Germany  
